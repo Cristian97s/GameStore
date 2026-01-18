@@ -1,0 +1,56 @@
+## [ Estructura de carpetas de compilación ]
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## [ Visual Studio ]
+.vs/
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+
+## [ Visual Studio Code ]
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## [ JetBrains (Rider/Resharper) ]
+.idea/
+*.sln.iml
+
+## [ NuGet ]
+# Ignora los paquetes instalados, ya que se restauran al compilar
+packages/
+*.nuget.props
+*.nuget.targets
+
+## [ Publicación y Salida ]
+publish/
+dist/
+out/
+[Dd]ebug/
+[Rr]elease/
+
+## [ Pruebas (Unit Testing) ]
+TestResults/
+*.sequenced
+
+## [ Archivos de configuración y secretos ]
+# Es buena práctica ignorar archivos de secretos locales
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+.env
+
+## [ Logs ]
+*.log
+
+## [ Sistema Operativo ]
+.DS_Store
+Thumbs.db
