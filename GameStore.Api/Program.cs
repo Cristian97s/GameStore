@@ -36,7 +36,7 @@ app.MapPost("/games", (CreateGameDto newGame) =>
 app.MapPut("/games/{id}", (int id, UpdateGameDto updateGame) =>
 {
     var index = games.FindIndex(game => game.Id == id);
-
+    // esta es una ruta estatica y si tenemos muchos hilos que intentan entrar ira mal
     games[index] = new GameDto(
         id,
         updateGame.Name,
@@ -47,5 +47,13 @@ app.MapPut("/games/{id}", (int id, UpdateGameDto updateGame) =>
 
     return Results.NoContent();
 } );
+
+// DELETE /games/1
+app.MapDelete("/games/{id}", (int id) =>
+{
+   games.RemoveAll(games => games.Id == id);
+
+   return Results.NoContent();
+});
 
 app.Run();
